@@ -15,3 +15,7 @@ A Python-based CLI tool to analyze password strength and generate secure passwor
 Python  
 Regex  
 Colorama
+
+## Live Demo
+
+🔗 Web App: https://password-security.streamlit.app/
